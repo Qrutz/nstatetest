@@ -1,0 +1,13 @@
+node_modules/
+artifacts/
+cache/
+typechain-types/
+.env
+
+# Portal
+portal/node_modules/
+portal/dist/
+
+# Hardhat
+coverage/
+coverage.json
